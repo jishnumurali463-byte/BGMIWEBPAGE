@@ -1,0 +1,172 @@
+/* img Section */
+.img {
+  min-height: 100vh;
+  background: url('./images/wp14914157-pubg-gaming-4k-wallpapers.webp') no-repeat center top/cover;
+  padding: 60px 0;
+}
+
+
+/* Text Side */
+.img-text h1 {
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+/* Store Button Images */
+.store-btn {
+  height: 55px;
+}
+
+/* Custom Buttons */
+.btn-warning {
+  background: #f7931e;
+  border: none;
+  border-radius: 6px;
+}
+
+.btn-dark {
+  background: #ffc107;
+  border: none;
+  border-radius: 6px;
+  color: #000;
+  font-weight: bold;
+}
+
+.video-container {
+    display: flex;
+    justify-content: center; /* Center horizontally */
+    align-items: center;     /* Center vertically if needed */
+    margin: 20px auto;       /* Add spacing */
+    width: 100%;
+}
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-10px);  /* lifts the card */
+  box-shadow: 0 8px 20px rgba(112, 42, 42, 0.2); /* stronger shadow */
+}
+.card:hover .card-title {
+  color: #ffc107; /* Bootstrap yellow */
+}
+
+#carouselExampleAutoplay {
+  background-color: #000;   /* Black background */
+  max-width: 100%;          /* Control width if needed */
+  max-height: 500px;        /* Set desired height */
+  margin: 0 auto;           /* Center carousel */
+  overflow: hidden;
+}
+
+#carouselExampleAutoplay .carousel-inner {
+  background-color: #000;   /* Ensures inside is also black */
+}
+
+#carouselExampleAutoplay img {
+  width: 100%;              /* Make images responsive */
+  height: 500px;            /* Fix height */
+  object-fit: contain;      /* Shows full image without cutting */
+  background-color: #000;   /* Fills extra space with black */
+}
+
+/* Banner background */
+.promo-banner {
+  background: url('./images/bg2.webp') no-repeat center center;
+  background-size: cover;
+  text-align: center;
+  padding: 60px 20px;
+  color: #222;
+}
+
+/* Center content */
+.promo-content {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Logo */
+.promo-logo {
+  width: 100px;
+  margin-bottom: 20px;
+  border-radius: 15px;
+}
+
+/* Text */
+.promo-banner h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* Buttons */
+.promo-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.promo-buttons img {
+  height: 50px;
+  transition: transform 0.3s ease;
+}
+
+.promo-buttons img:hover {
+  transform: scale(1.05);
+}
+.footer {
+  background: #000;
+  color: #ccc;
+  text-align: center;
+  padding: 30px 15px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.footer-logo img {
+  height: 50px;
+ 
+}
+
+.footer p {
+  margin: 5px 0 15px;
+  font-size: 14px;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.footer-links a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 14px;
+  position: relative;
+}
+
+.footer-links a::after {
+  content: "|";
+  margin-left: 10px;
+  color: #555;
+}
+
+.footer-links a:last-child::after {
+  content: "";
+}
+
+
+
+
+
